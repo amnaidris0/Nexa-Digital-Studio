@@ -1,0 +1,176 @@
+
+=========================================
+AI PROMPTS DOCUMENTATION
+Project: Nexa Digital Studio
+Category: Professional Service Business
+=========================================
+
+PROMPT 1: BUSINESS BRAND IDENTITY
+
+Act as a professional branding consultant.
+Create a fictional digital agency named
+"Nexa Digital Studio".
+
+The agency provides web development,
+brand identity, SEO optimization, and
+digital marketing services.
+
+Generate:
+- A professional business name
+- A memorable brand identity
+- A short business slogan
+- A mission statement
+- A professional brand description
+
+The brand should communicate creativity,
+innovation, reliability, and professionalism.
+
+-----------------------------------------
+
+PROMPT 2: WEBSITE HEADINGS AND CONTENT
+
+Act as an experienced website content writer.
+
+Generate professional website content for
+Nexa Digital Studio.
+
+Create content for these sections:
+- Home
+- About Us
+- Our Mission
+- Our Services
+- Why Choose Us
+- Contact Us
+
+Use clear, engaging, and professional English.
+Keep paragraphs concise and suitable for a
+modern business website.
+
+-----------------------------------------
+
+PROMPT 3: SERVICE DESCRIPTIONS
+
+Act as a digital marketing specialist.
+
+Write attractive descriptions for these
+four professional services:
+
+1. Web Development
+2. Brand Identity Design
+3. SEO Optimization
+4. Digital Marketing
+
+Each description should:
+- Explain the service
+- Highlight its business benefits
+- Use professional language
+- Be approximately 25-35 words
+
+-----------------------------------------
+
+PROMPT 4: CONTACT INFORMATION
+
+Generate fictional contact details for a
+professional digital agency operating in
+Karachi, Pakistan.
+
+Include:
+- Business email address
+- Business location
+- Working hours
+- A short contact invitation
+
+Use clearly identified fictional details
+and avoid using real personal information.
+
+-----------------------------------------
+
+PROMPT 5: WEBSITE DESIGN AND DEVELOPMENT
+
+Act as a professional frontend developer.
+
+Create a modern, responsive single-page
+business website using HTML5, CSS3,
+and vanilla JavaScript.
+
+Requirements:
+- Semantic HTML5 structure
+- Responsive navigation
+- Hero section
+- About section
+- Services section
+- Why Choose Us section
+- Contact form
+- Footer
+- Mobile-friendly layout
+- JavaScript form validation
+- Interactive mobile menu
+
+Use a modern navy blue and teal color scheme.
+Keep the code clean, organized, and beginner-friendly.
+
+-----------------------------------------
+
+PROMPT 6: RESPONSIVE CSS DESIGN
+
+Act as a professional CSS designer.
+
+Create an external stylesheet for a modern
+digital agency website.
+
+Include:
+- CSS reset
+- Flexbox and CSS Grid
+- Responsive media queries
+- Hover effects
+- Professional typography
+- Borders and backgrounds
+- Consistent margins and padding
+
+Ensure the website works on desktop,
+tablet, and mobile screens.
+
+-----------------------------------------
+
+PROMPT 7: JAVASCRIPT FUNCTIONALITY
+
+Act as a JavaScript developer.
+
+Create beginner-friendly JavaScript
+functionality for a business website.
+
+Implement:
+- Mobile navigation toggle
+- Dynamic copyright year
+- Contact form validation
+- Email format validation
+- Form success and error messages
+- DOM manipulation
+- Event listeners
+
+Use vanilla JavaScript without external libraries.
+
+-----------------------------------------
+
+PROMPT 8: PROJECT DOCUMENTATION
+
+Act as a technical documentation writer.
+
+Prepare a professional README.md file
+for a student web development project.
+
+Include:
+- Project overview
+- Project objectives
+- Technologies used
+- File structure
+- Installation instructions
+- GitHub repository setup
+- GitHub Pages deployment instructions
+- Live demo link placeholder
+
+Use clear and beginner-friendly language.
+
+=========================================
+END OF AI PROMPTS DOCUMENTATION
+=========================================
