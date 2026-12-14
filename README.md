@@ -142,10 +142,7 @@ Follow these steps:
 After successful deployment, your website
 will be available at:
 
-https://yourusername.github.io/nexa-digital-studio/
-
-Replace `yourusername` with your
-actual GitHub username.
+C:/Users/hp/Desktop/index.html
 
 ## AI Content Generation
 
